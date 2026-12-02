@@ -1,3 +1,12 @@
+
+MEDISAFE-IOT DRUG DETECTOR
+
+
+medisafe iot drug detector is a prototype model which detect the outdate vaccine or medical syrup by identifying the gas released by the medicine protect the people from defective vaccines
+
+
+
+
 ## 🎥 Demo Video - Working Proof
 
 https://github.com/siddhartha-c27/medisafe-iot-drug-detector/blob/main/demo%20video.mp4
