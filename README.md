@@ -30,7 +30,6 @@ https://github.com/siddhartha-c27/medisafe-iot-drug-detector/blob/main/WhatsApp%
 ### Full Setup with Arduino UNO
 ![Full Setup](20261202_180420.jpg)
 
-### OLED Display - Liver OK, Brain OK, Heart OK
 ![OLED Display](20261202_181749.jpg)
 
 ## 🛠 Components Used
