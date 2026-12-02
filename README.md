@@ -34,8 +34,7 @@ https://github.com/siddhartha-c27/medisafe-iot-drug-detector/blob/main/WhatsApp%
 
 ## 🛠 Components Used
 - Arduino UNO R3
-- MAX30102 - Heart Rate & SpO2 Sensor
-- MPU6050 - Fall Detection
+
 - MQ-135 - Air Quality / Gas Sensor
-- 0.96" OLED Display
-- Buzzer & LED for Alerts
+- ldr light detector
+  
